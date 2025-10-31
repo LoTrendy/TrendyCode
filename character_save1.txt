@@ -1,0 +1,9 @@
+Character Name: ChrisT
+Class: Rogue
+Level: 2
+Strength: 14
+Magic: 13
+Health: 90
+Gold: 220
+XP: 20
+Special: FRENZY
